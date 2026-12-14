@@ -1,0 +1,6 @@
+{
+  "name": "KF TRADING ACADEMY",
+  "description": "Hinglish Trading Learning Academy with Beginner & Pro modules, Candlestick Patterns, Interactive Chart Simulator, Quizzes, and Risk Calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

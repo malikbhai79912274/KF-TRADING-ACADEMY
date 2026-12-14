@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">KF TRADING ACADEMY</string>
+    <string name="nav_academy">Academy</string>
+    <string name="nav_patterns">Charts</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_tools">Tools</string>
+    <string name="mode_both">Both</string>
+    <string name="mode_beginner">Beginner</string>
+    <string name="mode_pro">Pro</string>
+    <string name="theme_dark">Dark Mode</string>
+    <string name="theme_light">Light Mode</string>
+    <string name="theme_system">System</string>
+    <string name="hero_subtitle">Zero se Pro Trader banne ka complete Hinglish roadmap</string>
+    <string name="disclaimer_education">Sirf Educational Purpose ke liye. Real trading se pehle apni research aur risk check zaroor karein.</string>
+</resources>
